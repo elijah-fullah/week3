@@ -1,13 +1,9 @@
-upper = "foday"
-print(upper.upper())
+firstName = "john"
+lastName = "doe"
+print(firstName+" "+lastName)
 
-lower = 'FODAY'
-print(lower.lower())
-
-print(lower.capitalize())
-print(lower[0:3])
-
-num1 = float(input("Enter a number: "))
-num2 = float(input("Enter another number: "))
-
-print(num1 * num2)
+print(firstName.upper())
+print(lastName.lower())
+print(firstName.title())
+print(lastName.title())
+print(firstName.capitalize())
